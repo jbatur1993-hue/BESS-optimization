@@ -1,0 +1,5 @@
+Source: Bundesnetzagentur | SMARD.de via Fraunhofer ISE Energy-Charts API
+https://api.energy-charts.info/price?bzn=SI&start=2026-11-01&end=2026-11-20
+License reported by API (as supplied by project author): CC BY 4.0 (creativecommons.org/licenses/by/4.0) from Bundesnetzagentur | SMARD.de
+https://creativecommons.org/licenses/by/4.0/
+Changes: JSON converted to CSV; Unix timestamps converted to UTC; rows sorted.
